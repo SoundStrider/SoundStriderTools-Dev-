@@ -1,7 +1,8 @@
 # About
 
 ---
-SoundStriderTools is currently in Beta release. Versions of this plugin from GitHub fall under a PolyForm Noncommercial License 1.0.0 . 
+SoundStriderTools is currently in Alpha release - Any scripting done on this version of the plugin will not be supported and will break and be invalidated by the next major release. 
+Versions of this plugin from GitHub fall under a PolyForm Noncommercial License 1.0.0 . 
 Once SoundStriderTools - Dev - is out of Beta, a commercial license will be available on the FAB. 
 
 SoundStriderTools - Dev is a collection of Unreal Engine tools intended for designers to improve workflows and ease development struggles. 
